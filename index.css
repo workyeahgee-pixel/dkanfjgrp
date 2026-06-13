@@ -158,6 +158,7 @@ header {
 .feature-card:nth-child(1) { animation: fadeUp 1s ease-out 0.4s forwards; }
 .feature-card:nth-child(2) { animation: fadeUp 1s ease-out 0.5s forwards; }
 .feature-card:nth-child(3) { animation: fadeUp 1s ease-out 0.6s forwards; }
+.feature-card:nth-child(4) { animation: fadeUp 1s ease-out 0.7s forwards; }
 
 .feature-card .icon {
     font-size: 3rem;
